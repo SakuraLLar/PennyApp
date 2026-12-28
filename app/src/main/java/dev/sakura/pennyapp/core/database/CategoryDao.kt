@@ -7,7 +7,7 @@ import kotlinx.coroutines.flow.Flow
 @Dao
 interface CategoryDao {
     @Query("SELECT * FROM categories WHERE id = :id LIMIT 1")
-    suspend fun getByID(id: Long): CategoryEntity?
+    suspend fun getById(id: Long): CategoryEntity?
 
     @Query(
         """

@@ -2,8 +2,9 @@ package dev.sakura.pennyapp.domain
 
 import dev.sakura.pennyapp.core.model.Transaction
 import dev.sakura.pennyapp.core.model.TransactionType
+import javax.inject.Inject
 
-class AddTransactionUseCase(
+class AddTransactionUseCase @Inject constructor(
     private val repository: TransactionRepository,
     private val accountRepository: AccountRepository,
     private val categoryRepository: CategoryRepository,
